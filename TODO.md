@@ -1,3 +1,4 @@
+ * gRPC TLS with client cert verification
  * Division task type
  * Localization (and User settings)
  * Separate the bot and the state machine
